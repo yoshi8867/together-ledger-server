@@ -13,6 +13,7 @@ Together Ledger 앱의 데이터 동기화를 담당하는 백엔드 서버입�
 
 - 회원 인증 (회원가입 / 로그인)
 - 가계부 데이터 동기화
+- 식단 앱(meal-plan) 데이터 동기화: `/meal/push`, `/meal/pull`. 계정은 가계부와 같이 쓰고 테이블은 `meal_` 접두어(`meal_menus`, `meal_plans`)로 따로 둔다. 서버 시작 시 `src/mealSchema.js`가 없으면 만든다. 주고받는 모양은 meal-plan 레포의 `docs/sync-api.md`
 
 ## 시작하기
 
